@@ -1,93 +1,98 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tarun G | Sr. DevOps Engineer</title>
-<meta name="description" content="Portfolio of Tarun, infrastructure and DevOps engineer in Indore.">
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071426">
+  <meta name="description" content="Tarun Ghuge, Sr. DevOps Engineer with 7+ years across AWS, Azure and GCP: Kubernetes, Terraform, CI/CD and observability.">
+  <title>Tarun Ghuge | DevOps Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="progress" aria-hidden="true"></div>
-<header class="nav">
-  <a class="logo" href="#top">DevOps Portfolio</a>
-  <nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Projects</a><a href="#experience">Experience</a><a class="pill" href="#contact">Contact</a><a class="pill resume" href="Tarun-Ghuge-Resume.pdf" download><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m-5-5 5 5 5-5M5 21h14"/></svg>Resume</a></nav>
-</header>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Tarun Ghuge home"><span>tarun<span class="brand-dot">.</span>ops</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#stack">Tech stack</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="Tarun-Ghuge-Resume.pdf" class="nav-cta" download>Resume <span>↓</span></a>
+    </nav>
+    <button class="theme-toggle" aria-label="Toggle color theme" title="Toggle theme"><span class="theme-icon">☼</span></button>
+  </header>
 
-<main id="top">
-<section class="hero">
-  <div>
-    <h1>Tarun Ghuge</h1>
-    <p class="role">Senior DevOps Engineer & SRE</p>
-    <p>7+ years in cloud infrastructure and operations. I work on multi cloud, uptime monitoring and architecture diagrams at Serosoft.</p>
-    <p class="loc"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M12 2a8 8 0 0 0-8 8c0 5.4 8 12 8 12s8-6.600 8-12a8 8 0 0 0-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>Indore, Madhya Pradesh, India</p>
-  </div>
-  <div class="scene">
-    <div class="ring r1"><i></i></div><div class="ring r2"><i></i></div><div class="ring r3"><i></i></div>
-    <div class="core">TG<img src="photo.jpg" alt="Photo of Tarun" onerror="this.remove()"></div>
-  </div>
-<a class="cue" href="#about">Scroll to explore <span aria-hidden="true">↓</span></a>
-</section>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> INFRASTRUCTURE · CLOUD · AUTOMATION</div>
+        <p class="hero-kicker">Hello, I’m <strong>Tarun Ghuge</strong></p>
+        <h1>Cloud &amp; DevOps<br><span class="gradient-text">Engineering.</span></h1>
+        <p class="hero-description">Sr. DevOps Engineer with 7+ years across AWS, Azure and GCP. I automate delivery, run Kubernetes platforms and keep high-traffic systems observable and cost-aware.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#projects">Explore my work <span>↘</span></a><a class="button button-secondary" href="#contact">Get in touch</a></div>
+      </div>
+      <div class="hero-visual" aria-label="Illustrative delivery pipeline">
+        <ol class="run"><li><i>✓</i><div><b>Commit</b></div></li><li><i>✓</i><div><b>Build & test</b></div></li><li><i>✓</i><div><b>Containerise</b></div></li><li><i>✓</i><div><b>Deploy</b></div></li><li><i>✓</i><div><b>Observe</b></div></li></ol>
+      </div>
+      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
 
-<section id="about" class="block">
-  <h2>About me</h2>
-  <p class="intro">Infrastructure and DevOps engineer focused on keeping services available and systems easy to understand. [Add what you enjoy and what you are learning.]</p>
-  <ul class="points"><li>Cloud infrastructure on GCP</li><li>Uptime monitoring and dashboards</li><li>Architecture documentation</li><li>CI/CD and automation</li></ul>
-</section>
+    <section class="section about-section" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / ABOUT</p><h2>Infrastructure that<br><span class="muted-heading">just works.</span></h2></div>
+      <div class="about-content">
+        <p class="lead">I build cloud platforms that release faster, stay available and cost less to run.</p>
+        <p>My experience covers multi-cloud architecture, containers, infrastructure as code, CI/CD, networking and security. It spans live OTT streaming, education ERP and a government-sector platform.</p>
+        <div class="about-pills"><span>Multi-cloud</span><span>Kubernetes</span><span>DevSecOps</span><span>Observability</span><span>Cost optimisation</span></div>
+      </div>
+    </section>
 
-<section id="skills" class="block">
-  <h2>Technical skills</h2>
-  <div class="bento">
-    <article class="tile half"><h3>Cloud & DevOps</h3><ul class="tags"><li>Azure</li><li>Jenkins</li><li>Docker</li><li>Kubernetes</li><li>Terraform</li><li>GitHub Actions</li><li>CI/CD</li><li>Infrastructure as Code</li></ul></article>
-    <article class="tile half coral"><h3>Tools & Others</h3><ul class="tags"><li>Git</li><li>VS Code</li><li>Postman</li><li>Cursor</li><li>Jira</li><li>Agile Methodologies</li><li>Linux</li><li>Bash Scripting</li><li>Ansible</li><li>Prometheus</li><li>Grafana</li><li>SonarQube</li><li>Kubernetes</li></ul></article>
-    <article class="tile half"><h3>Programming Languages and Scripting</h3><ul class="tags"><li>Shell Scripting</li><li>PowerShell</li><li>SQL</li></ul></article>
-    <article class="tile quarter violet"><h3>Web Technologies</h3><ul class="tags"><li>Django</li></ul></article>
-    <article class="tile quarter"><h3>Databases</h3><ul class="tags"><li>PostgreSQL</li><li>MySQL</li></ul></article>
-  </div>
-</section>
+    <section class="section stack-section" id="stack">
+      <div class="section-heading section-heading-row"><div><p class="eyebrow">02 / TOOLKIT</p><h2>Engineering <span class="muted-heading">toolkit.</span></h2></div><p class="section-note">A practical toolkit for building, shipping and operating services.</p></div>
+      <div class="stack-grid">
+        <article class="stack-card stack-featured"><div class="stack-icon">☁</div><p class="card-label">CLOUD & EDGE</p><h3>Build the foundation.</h3><div class="chip-list"><span>AWS</span><span>Azure</span><span>GCP</span><span>DigitalOcean</span><span>Neev Cloud</span><span>Cloudflare</span><span>Akamai</span><span>Networking</span></div></article>
+        <article class="stack-card"><div class="stack-icon">▤</div><p class="card-label">CONTAINERS & IAC</p><h3>Scale repeatably.</h3><div class="chip-list"><span>Kubernetes</span><span>Docker</span><span>Terraform</span><span>Ansible</span><span>Linux</span><span>Shell scripting</span></div></article>
+        <article class="stack-card"><div class="stack-icon">⎇</div><p class="card-label">CI/CD & COLLABORATION</p><h3>Ship with confidence.</h3><div class="chip-list"><span>Jenkins</span><span>GitHub Actions</span><span>Bitbucket</span><span>JFrog</span><span>Jira</span><span>Confluence</span></div></article>
+        <article class="stack-card"><div class="stack-icon">⌁</div><p class="card-label">OBSERVABILITY</p><h3>Know what is happening.</h3><div class="chip-list"><span>Prometheus</span><span>Grafana</span><span>Datadog</span><span>New Relic</span><span>Splunk</span><span>Zabbix</span><span>Nagios</span><span>Uptime Kuma</span><span>PagerDuty</span></div></article>
+        <article class="stack-card"><div class="stack-icon">◇</div><p class="card-label">SECURITY & QUALITY</p><h3>Secure by default.</h3><div class="chip-list"><span>SSL/TLS</span><span>Burp Suite</span><span>SonarQube</span><span>JMeter</span></div></article>
+        <article class="stack-card"><div class="stack-icon">⌘</div><p class="card-label">DATA, WEB & AI</p><h3>Support dependable apps.</h3><div class="chip-list"><span>Redis</span><span>Databases</span><span>Nginx</span><span>Apache</span><span>AI tools</span><span>Prompting</span></div></article>
+        </div>
+    </section>
 
-<section id="work" class="block">
-  <h2>Projects</h2>
-  <article class="spot">
-    <div class="art monitor"><img class="shot" src="project-monitoring.png" alt="Project screenshot" onerror="this.remove()"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
-    <div><h3>Domain uptime monitoring</h3><p>Monitoring stack for domain uptime. [Add your role and result.]</p><ul class="tags"><li>Uptime Kuma</li><li>Nginx</li><li>Grafana</li></ul></div>
-  </article>
-  <article class="spot">
-    <div class="art arch"><span>Users</span><em>→</em><span>Nginx</span><em>→</em><span>App VM</span><small>↑ checks and dashboards</small><span class="mon">Monitoring</span><img class="shot" src="project-architecture.png" alt="Project screenshot" onerror="this.remove()"></div>
-    <div><h3>Cloud architecture diagrams</h3><p>GCP architecture turned into readable diagrams. [Add a sanitised example.]</p><ul class="tags"><li>GCP</li><li>draw.io</li></ul></div>
-  </article>
-  <article class="spot">
-    <div class="art code" aria-hidden="true">&lt;/&gt;</div>
-    <div><h3>Portfolio website</h3><p>Responsive portfolio hosted free on GitHub Pages. <a href="https://github.com/">View code</a></p><ul class="tags"><li>HTML</li><li>CSS</li><li>GitHub Pages</li></ul></div>
-  </article>
-</section>
+    <section class="section projects-section" id="projects">
+      <div class="section-heading section-heading-row"><div><p class="eyebrow">03 / SELECTED WORK</p><h2>Selected <span class="muted-heading">engineering work.</span></h2></div><p class="section-note">Selected engineering work across delivery automation, cloud operations and platform reliability.</p></div>
+      <div class="project-filters" role="group" aria-label="Filter projects">
+        <button class="filter-button active" data-filter="all">All work <span>03</span></button><button class="filter-button" data-filter="cloud">Cloud</button><button class="filter-button" data-filter="delivery">CI/CD</button><button class="filter-button" data-filter="operations">Operations</button>
+      </div>
+      <div class="project-grid">
+        <article class="project-card project-large" data-category="cloud" tabindex="0" role="button" aria-label="View JioCinema live streaming project">
+          <div class="project-art cloud-art"><div class="art-caption">MULTI-CLOUD DELIVERY <span>01</span></div><div class="cloud-diagram"><div class="cloud-box">MULTI-CDN</div><div class="cloud-connector"></div><div class="cloud-row"><span>AWS</span><span>AZURE</span><span>GCP</span></div><small>LIVE · SCALABLE · LOW LATENCY</small></div></div>
+          <div class="project-info"><div class="project-type">LIVE STREAMING · OTT</div><h3>JioCinema live streaming</h3><p>Part of the infrastructure work behind IPL 2023, when JioCinema reached 3.2 crore concurrent viewers. Worked on multi-cloud and multi-CDN architecture, GKE microservices, blue-green releases, load testing and live monitoring, with a 15% operational cost reduction. Also managed infrastructure for Bigg Boss 16 on Voot.</p><div class="project-tags"><span>AWS</span><span>Azure</span><span>GCP</span><span>Akamai</span><span>GKE</span></div><span class="card-open">Explore case study ↗</span></div>
+        </article>
+        <article class="project-card" data-category="delivery" tabindex="0" role="button" aria-label="View Academia ERP delivery platform project">
+          <div class="project-art pipeline-art"><div class="art-caption">DEPLOYMENT WORKFLOW <span>02</span></div><div class="pipeline-flow"><span>COMMIT</span><i>→</i><span>BUILD</span><i>→</i><span>PACKAGE</span><i>→</i><span class="pipeline-active">DEPLOY</span></div><div class="pipeline-branch"><b>DEV</b><b>QA</b><b>PRE-PROD</b><small>automated releases</small></div></div>
+          <div class="project-info"><div class="project-type">EDUCATION ERP · SIS</div><h3>Academia ERP delivery platform</h3><p>Automated Jenkins and Bitbucket pipelines with Terraform, cutting deployment time by 70%. Ran Kubernetes for 50+ microservices at 99.99% uptime, supported the move from monolith to microservices and led a team of three.</p><div class="project-tags"><span>Kubernetes</span><span>Terraform</span><span>Jenkins</span><span>Bitbucket</span></div><span class="card-open">Explore case study ↗</span></div>
+        </article>
+        <article class="project-card" data-category="operations" tabindex="0" role="button" aria-label="View Ethanol For India project">
+          <div class="project-art monitor-art"><div class="art-caption">SERVICE HEALTH <span>03</span></div><div class="monitor-screen"><div class="monitor-top"><span>PLATFORM HEALTH</span><b>DEMO</b></div><div class="chart-bars"><i style="height:42%"></i><i style="height:68%"></i><i style="height:55%"></i><i style="height:82%"></i><i style="height:64%"></i><i style="height:91%"></i><i style="height:73%"></i><i style="height:100%"></i><i style="height:78%"></i><i style="height:88%"></i><i style="height:67%"></i><i style="height:94%"></i></div><div class="monitor-legend"><span>Monitoring dashboards</span><span>Illustrative data</span></div></div></div>
+          <div class="project-info"><div class="project-type">GOVERNMENT SECTOR</div><h3>Ethanol For India</h3><p>Provisioned resilient infrastructure, built security checks into release cycles, tuned the existing setup, reviewed cloud spend weekly and created real-time dashboards.</p><div class="project-tags"><span>DevSecOps</span><span>Monitoring</span><span>Cost control</span></div><span class="card-open">Explore case study ↗</span></div>
+        </article>
+        </div>
+    </section>
 
-<section id="experience" class="block">
-  <h2>Professional experience</h2>
-  <div class="timeline">
-  <div class="job">
-    <p>02/2024 to present<br>Indore, India</p>
-    <div><h3>Senior DevOps Engineer</h3><strong>Serosoft</strong>
-      <ul><li>Work with GCP and cloud VMs</li><li>Monitor uptime using Uptime Kuma and Grafana</li><li>Prepare architecture diagrams</li><li>[Achievement with a real number]</li></ul><ul class="tags"><li>GCP</li><li>Nginx</li><li>Grafana</li><li>Uptime Kuma</li></ul></div>
-  </div>
-  <div class="job">
-    <p>2019 to 2024<br>Indore, India</p>
-    <div><h3>DevOps Engineer</h3><strong>RWS</strong><ul><li>[What you did]</li></ul></div>
-  </div>
-</div>
-</section>
+    <section class="section experience-section" id="experience">
+      <div class="section-heading"><p class="eyebrow">04 / EXPERIENCE</p><h2>Engineering experience<br><span class="muted-heading">in practice.</span></h2></div>
+      <div class="experience-list">
+        <div class="experience-line"></div>
+        <article class="experience-item"><div class="experience-date">FEB 2024 – PRESENT <span>INDORE, INDIA</span></div><div class="experience-detail"><p class="company-name">Serosoft Solutions Pvt. Ltd.</p><h3>Senior DevOps Engineer</h3><ul><li>Automate build and deployment pipelines and infrastructure as code.</li><li>Operate cloud and Kubernetes environments with a focus on availability.</li><li>Monitor service health and document architecture.</li></ul><div class="project-tags"><span>Kubernetes</span><span>Terraform</span><span>Jenkins</span><span>Uptime Kuma</span></div></div></article>
+        <article class="experience-item"><div class="experience-date">DEC 2019 – JAN 2024 <span>INDORE, INDIA</span></div><div class="experience-detail"><p class="company-name">RWS Group</p><h3>DevOps Engineer</h3><ul><li>Designed and ran multi-cloud infrastructure for large-scale OTT streaming.</li><li>Managed blue-green releases across production environments.</li><li>Used observability tooling for live-event monitoring.</li></ul><div class="project-tags"><span>AWS</span><span>Azure</span><span>GCP</span><span>Observability</span></div></div></article>
+        </div>
+    </section>
 
-<section class="block" aria-label="CI/CD pipeline">
-  <ol class="pipe"><li><b>Code</b></li><li><b>Build</b></li><li><b>Test</b></li><li><b>Deploy</b></li><li><b>Monitor</b></li></ol>
-</section>
+    <section class="contact-section" id="contact"><div class="contact-orbit"></div><div class="contact-content"><p class="eyebrow">05 / CONTACT</p><h2>Let's make systems<br><span class="gradient-text">work better.</span></h2><p>Open to conversations about cloud infrastructure, DevOps and platform operations.</p><div class="contact-links"><a href="mailto:YOUR_EMAIL@gmail.com">Email me ↗</a><a href="https://www.linkedin.com/in/tarunghuge/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/tarunghuge" target="_blank" rel="noreferrer">GitHub ↗</a><a href="Tarun-Ghuge-Resume.pdf" download>Download resume</a></div></div></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#home"><span>tarun<span class="brand-dot">.</span>ops</span></a><span>© <span id="year"></span> Tarun Ghuge · Built with ❤️</span><a href="#home" class="back-top">BACK TO TOP ↑</a></footer>
 
-<section id="contact" class="cta">
-  <h2>Get in touch</h2>
-  <p>Open to conversations about Cloud and DevOps.</p>
-  <div class="actions"><a class="btn" href="mailto:you@example.com">Email me</a><a class="btn ghost" href="https://www.linkedin.com/tarunghuge">LinkedIn</a><a class="btn ghost" href="https://github.com/">GitHub</a></div>
-</section>
-</main>
-<footer>© 2026 Tarun G</footer>
+  <dialog class="project-dialog" aria-labelledby="dialog-title"><button class="dialog-close" aria-label="Close project details">×</button><p class="eyebrow" id="dialog-type">PROJECT DETAILS</p><h2 id="dialog-title"></h2><p id="dialog-description"></p></dialog>
+  <script src="script.js"></script>
 </body>
 </html>
