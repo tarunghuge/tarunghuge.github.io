@@ -1,0 +1,17 @@
+const menuButton=document.querySelector('.menu-toggle');
+const nav=document.querySelector('.main-nav');
+menuButton.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open));});
+nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');menuButton.setAttribute('aria-expanded','false');}));
+const themeButton=document.querySelector('.theme-toggle');
+themeButton.addEventListener('click',()=>{const light=document.documentElement.dataset.theme!=='light';document.documentElement.dataset.theme=light?'light':'dark';themeButton.querySelector('.theme-icon').textContent=light?'☾':'☼';});
+document.getElementById('year').textContent=new Date().getFullYear();
+const filters=document.querySelectorAll('.filter-button');
+const cards=document.querySelectorAll('.project-card');
+filters.forEach(button=>button.addEventListener('click',()=>{filters.forEach(item=>item.classList.remove('active'));button.classList.add('active');const filter=button.dataset.filter;cards.forEach(card=>card.classList.toggle('hidden',filter!=='all'&&card.dataset.category!==filter));}));
+const dialog=document.querySelector('.project-dialog');
+const closeDialog=()=>dialog.close();
+document.querySelector('.dialog-close').addEventListener('click',closeDialog);
+cards.forEach(card=>{const open=()=>{document.getElementById('dialog-title').textContent=card.querySelector('h3').textContent;document.getElementById('dialog-type').textContent=card.querySelector('.project-type').textContent;document.getElementById('dialog-description').textContent=card.querySelector('.project-info p').textContent;dialog.showModal();};card.addEventListener('click',open);card.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();open();}});});
+dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close();});
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}}),{threshold:.12});
+document.querySelectorAll('.section,.contact-section,.project-card,.stack-card,.experience-item').forEach(element=>{element.classList.add('reveal');observer.observe(element);});
